@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>graphwise · function plotter</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="halo" aria-hidden="true"></div>
+<main class="shell">
+<header><div class="brand"><span class="mk"></span><div><h1>graphwise</h1><p>Plot functions, find roots</p></div></div>
+<button id="theme" aria-label="Toggle theme"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg></button></header>
+<section class="lay">
+<aside class="card"><h3>Functions</h3><div id="fns"></div><button class="add" id="add">+ Add function</button><h3 class="sp">Roots of first</h3><div id="roots" class="roots"></div><p class="hint">Drag to pan, scroll to zoom. Use x, pi, e, sin, cos, sqrt, ln, abs, ^.</p></aside>
+<div class="card plot"><canvas id="cv"></canvas><div class="readout" id="ro"></div></div>
+</section></main><script type="module" src="app.js"></script></body></html>

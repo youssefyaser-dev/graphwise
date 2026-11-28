@@ -1,0 +1,1 @@
+{ "name": "graphwise", "version": "1.0.0", "description": "Function plotter with a hand-written expression parser, pan and zoom, root finding and up to four curves.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8830" }, "license": "MIT" }
